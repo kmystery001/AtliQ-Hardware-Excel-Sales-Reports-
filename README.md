@@ -99,6 +99,37 @@ The dashboard enables analysis of questions such as:
 
 ---
 
+## Report Catalog
+
+The project consists of multiple analytical reports designed to evaluate sales performance, profitability, market growth, customer contribution, and financial outcomes across different business dimensions.
+
+| Report                                | Description                                                                                                                                                                                                                                                                |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Division Level Report.pdf**         | Analyzes sales and profitability performance across business divisions, highlighting revenue contribution, gross margin trends, and operational performance differences. Enables comparison of division-level financial outcomes and identification of key growth drivers. |
+| **GM by Quarters (Sub-Zone).pdf**     | Examines Gross Margin performance across fiscal quarters and geographical sub-zones to identify seasonal trends, profitability fluctuations, and regional margin consistency. Supports deeper understanding of profit generation patterns over time.                       |
+| **Market Performance vs Targets.pdf** | Compares actual market performance against predefined sales targets to evaluate achievement levels, identify underperforming markets, and measure progress toward business objectives. Helps prioritize markets requiring strategic attention.                             |
+| **Net Sales - Country.pdf**           | Provides a country-level view of net sales performance, enabling comparison of revenue contribution across geographic regions. Highlights high-performing countries and opportunities for market expansion.                                                                |
+| **Net Sales Performance.pdf**         | Tracks overall net sales performance across multiple business dimensions, offering insights into revenue growth, sales trends, and contribution patterns. Supports monitoring of business performance over different reporting periods.                                    |
+| **New Products 2021.pdf**             | Evaluates the performance of products launched in 2021 by analyzing sales contribution, revenue generation, and market adoption. Helps assess product launch effectiveness and identify successful new offerings.                                                          |
+| **P & L by Fiscal Years.pdf**         | Presents a multi-year Profit & Loss analysis covering Net Sales, COGS, Gross Margin, and Gross Margin %. Enables year-over-year financial comparison and assessment of long-term business profitability trends.                                                            |
+| **P & L for Countries.pdf**           | Analyzes country-level profitability by comparing revenue, costs, and gross margins across regions. Provides visibility into geographic profit drivers and areas requiring financial optimization.                                                                         |
+| **Market Performance vs Growth.pdf**  | Measures market-level performance alongside growth rates to identify expanding, stable, and declining markets. Supports strategic planning by highlighting areas with the strongest revenue growth potential.                                                              |
+| **Top & Bottom N Products.pdf**       | Ranks products based on key performance metrics to identify top-performing and underperforming items. Helps uncover revenue drivers, product profitability patterns, and opportunities for portfolio optimization.                                                         |
+
+### Key Business Areas Covered
+
+* Sales Performance Analysis
+* Profit & Loss (P&L) Reporting
+* Gross Margin & Profitability Analysis
+* Market & Regional Performance Evaluation
+* Country-Level Revenue Analysis
+* Product Performance Tracking
+* Target vs Actual Performance Monitoring
+* Growth Trend Analysis
+* Financial KPI Reporting
+* Executive Dashboarding & Business Intelligence
+
+
 ## Technical Implementation
 
 ### Data Preparation
